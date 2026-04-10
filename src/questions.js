@@ -1,0 +1,17 @@
+export const questions = [
+  { question: "Thủ đô của Nhật Bản là gì?", options: ["Seoul", "Tokyo", "Beijing", "Bangkok"], answer: 1 },
+  { question: "Món ăn truyền thống của Ý là gì?", options: ["Sushi", "Pizza", "Kimchi", "Phở"], answer: 1 },
+  { question: "Nước nào có tháp Eiffel?", options: ["Đức", "Ý", "Pháp", "Anh"], answer: 2 },
+  { question: "Ngôn ngữ chính của Úc?", options: ["Anh", "Pháp", "Đức", "TBN"], answer: 0 },
+  { question: "Hàn Quốc nổi tiếng với?", options: ["Kimchi", "Pizza", "Burger", "Taco"], answer: 0 },
+  { question: "Canada thuộc châu lục nào?", options: ["Á", "Âu", "Mỹ", "Phi"], answer: 2 },
+  { question: "Đức nổi tiếng với lễ hội nào?", options: ["Oktoberfest", "Carnival", "Holi", "Songkran"], answer: 0 },
+  { question: "Mỹ có bao nhiêu bang?", options: ["48", "50", "52", "49"], answer: 1 },
+  { question: "Singapore nổi tiếng với gì?", options: ["Sạch sẽ", "Sa mạc", "Núi", "Tuyết"], answer: 0 },
+  { question: "Anh dùng đơn vị tiền tệ gì?", options: ["Euro", "Pound", "USD", "Yen"], answer: 1 },
+  { question: "Pháp nói ngôn ngữ gì?", options: ["Anh", "Đức", "Pháp", "Ý"], answer: 2 },
+  { question: "Úc nổi tiếng với động vật nào?", options: ["Kangaroo", "Hổ", "Gấu trúc", "Sư tử"], answer: 0 },
+  { question: "Hàn Quốc thủ đô là?", options: ["Busan", "Seoul", "Incheon", "Daegu"], answer: 1 },
+  { question: "Nhật Bản nổi tiếng với hoa gì?", options: ["Hoa hồng", "Hoa đào", "Hoa anh đào", "Hoa mai"], answer: 2 },
+  { question: "Món ăn Việt Nam nổi tiếng?", options: ["Pizza", "Phở", "Burger", "Sushi"], answer: 1 },
+];

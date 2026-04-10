@@ -1,0 +1,60 @@
+.quiz-shell {
+	position: relative;
+	overflow: hidden;
+	background:
+		radial-gradient(circle at 12% 8%, rgba(34, 197, 94, 0.15), transparent 38%),
+		radial-gradient(circle at 92% 88%, rgba(14, 165, 233, 0.2), transparent 36%),
+		linear-gradient(145deg, #f8fafc 0%, #edf6ff 46%, #f0fdf4 100%);
+}
+
+.quiz-shell::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	background-image: linear-gradient(rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+	background-size: 24px 24px;
+	mask-image: radial-gradient(circle at center, black 35%, transparent 88%);
+}
+
+.quiz-card {
+	border: 1px solid rgba(148, 163, 184, 0.32);
+	border-radius: 28px;
+	padding: clamp(1.1rem, 1.8vw, 1.5rem);
+	background: rgba(255, 255, 255, 0.78);
+	backdrop-filter: blur(8px);
+	box-shadow:
+		0 24px 48px -26px rgba(14, 165, 233, 0.45),
+		0 14px 24px -20px rgba(2, 132, 199, 0.5);
+}
+
+.quiz-card > div {
+	position: relative;
+	z-index: 2;
+}
+
+.quiz-orb {
+	animation: floaty 7s ease-in-out infinite;
+}
+
+.quiz-orb-right {
+	animation-delay: -2s;
+}
+
+@keyframes floaty {
+	0%,
+	100% {
+		transform: translate(0, 0) scale(1);
+	}
+	50% {
+		transform: translate(8px, -12px) scale(1.04);
+	}
+}
+
+@media (max-width: 640px) {
+	.quiz-card {
+		border-radius: 24px;
+		padding: 1rem;
+	}
+}
